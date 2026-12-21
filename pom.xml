@@ -9,7 +9,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-dependencies</artifactId>
-		<version>4.2.0</version>
+		<version>4.2.1</version>
 	</parent>
 
 	<groupId>ch.ge.cti.composant</groupId>
